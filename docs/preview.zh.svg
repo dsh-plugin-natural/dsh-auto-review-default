@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="246" viewBox="0 0 720 246" fill="none" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect width="720" height="246" rx="20" fill="#F3F6FC"/>
+<g transform="translate(24 0)">
+<g transform="translate(-7 17) scale(1.32)">
+  <g transform="translate(1.5 1.5) scale(0.9166666667)">
+    <path d="M5 10a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v3l-4-1.4-8.8 3v5.6q0 2 .7 3.8h-1.4l-5 3.5Q7.5 28 7.5 27v-3.3A4 4 0 0 1 5 20Z" fill="url(#a)" fill-opacity=".65"/>
+    <path d="M23 13.3l7 2.4v4.6c0 4.5-2.9 8-7 9.4-4.1-1.4-7-4.9-7-9.4v-4.6Z" fill="url(#a)"/>
+    <path d="M19.8 21l2.1 2.1 4.3-4.3" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <linearGradient id="a" x1="18" y1="6" x2="18" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF" />
+      <stop offset="1" stop-color="#4A65E8" />
+    </linearGradient>
+  </defs>
+</g>
+<text x="48" y="48" font-size="23" fill="#172943" font-weight="700">新建会话</text>
+<text x="2" y="84" font-size="16" fill="#475C7D" font-weight="400">默认选中自动审查</text>
+<rect x="0" y="105" width="324" height="118" rx="17" fill="#E6EBF5"/>
+<rect x="0.5" y="102" width="323" height="118" rx="17" fill="white" stroke="#D5DFEF"/>
+<text x="19" y="139" font-size="17" fill="#293A55" font-weight="400">帮我检查这次改动</text>
+<rect x="15" y="161" width="148" height="42" rx="21" fill="#E8F0FF"/>
+<path d="M39 170l10 3.5v7.2q0 8-10 12-10-4-10-12v-7.2Z" fill="#4075E9"/><path d="m35 181 2.8 2.8 5.4-5.4" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58" y="188" font-size="16" fill="#245AC4" font-weight="600">自动审查</text>
+<path d="M135 180l5 5 5-5" stroke="#245AC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="288" cy="182" r="19" fill="#273850"/>
+<path d="M288 190v-16m-7 7 7-7 7 7" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(372 0)">
+<g transform="translate(2 25)" stroke="#617394" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13a15 15 0 1 1 2 12M2 4v10h10M17 9v9l6 4"/></g>
+<text x="48" y="48" font-size="23" fill="#172943" font-weight="700">恢复会话</text>
+<text x="2" y="84" font-size="16" fill="#475C7D" font-weight="400">保留上次选择的权限（例如只读）</text>
+<rect x="0" y="105" width="324" height="118" rx="17" fill="#E6EBF5"/>
+<rect x="0.5" y="102" width="323" height="118" rx="17" fill="white" stroke="#D5DFEF"/>
+<text x="19" y="139" font-size="17" fill="#293A55" font-weight="400">继续分析上次的报错</text>
+<rect x="15" y="161" width="158" height="42" rx="21" fill="#EFF2F7"/>
+<path d="M27 182Q39 166 51 182Q39 198 27 182Z" stroke="#596986" stroke-width="2"/><circle cx="39" cy="182" r="4" fill="#596986"/>
+<text x="58" y="188" font-size="16" fill="#41526E" font-weight="600">Read Only</text>
+<path d="M145 180l5 5 5-5" stroke="#596986" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="288" cy="182" r="19" fill="#273850"/>
+<path d="M288 190v-16m-7 7 7-7 7 7" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

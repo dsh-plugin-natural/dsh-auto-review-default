@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto review by default",
+    "description": "Auto review is enabled by default for new sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}

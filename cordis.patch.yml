@@ -1,0 +1,9 @@
+# The Auto review integration must be live for the `auto` preset to exist
+# and for stored Auto sessions to restore. Its row id matches the shipped
+# bundle so an existing installation is overridden in place, not duplicated.
+- insert:
+    - id: auto-review
+      name: '@deepseek-ai/dsh-experimental-auto-review'
+    - id: auto-review-default
+      name: '@dsh-plugin-natural/dsh-auto-review-default'
+      config: {}

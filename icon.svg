@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield adapted from @deepseek-ai/dsh-experimental-auto-review (MIT) -->
+  <g transform="translate(1.5 1.5) scale(0.9166666667)">
+    <path d="M5 10a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v3l-4-1.4-8.8 3v5.6q0 2 .7 3.8h-1.4l-5 3.5Q7.5 28 7.5 27v-3.3A4 4 0 0 1 5 20Z" fill="url(#a)" fill-opacity=".65"/>
+    <path d="M23 13.3l7 2.4v4.6c0 4.5-2.9 8-7 9.4-4.1-1.4-7-4.9-7-9.4v-4.6Z" fill="url(#a)"/>
+    <path d="M19.8 21l2.1 2.1 4.3-4.3" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <linearGradient id="a" x1="18" y1="6" x2="18" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF" />
+      <stop offset="1" stop-color="#4A65E8" />
+    </linearGradient>
+  </defs>
+</svg>

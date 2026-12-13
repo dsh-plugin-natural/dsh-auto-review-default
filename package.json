@@ -1,0 +1,25 @@
+{
+  "name": "@dsh-plugin-natural/dsh-auto-review-default",
+  "version": "1.0.0",
+  "description": "Enable Auto review for new DeepSeek Harness sessions without changing existing sessions.",
+  "author": "dsh-plugin-natural",
+  "license": "MIT",
+  "homepage": "https://github.com/dsh-plugin-natural/dsh-auto-review-default#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-plugin-natural/dsh-auto-review-default.git"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "auto-review"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
