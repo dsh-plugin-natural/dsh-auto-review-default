@@ -5,5 +5,5 @@
     - id: auto-review
       name: '@deepseek-ai/dsh-experimental-auto-review'
     - id: auto-review-default
-      name: '@dsh-plugin-natural/dsh-auto-review-default'
+      name: 'dsh-auto-review-default'
       config: {}

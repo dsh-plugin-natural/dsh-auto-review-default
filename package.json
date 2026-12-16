@@ -1,5 +1,5 @@
 {
-  "name": "@dsh-plugin-natural/dsh-auto-review-default",
+  "name": "dsh-auto-review-default",
   "version": "1.0.0",
   "description": "Enable Auto review for new DeepSeek Harness sessions without changing existing sessions.",
   "author": "dsh-plugin-natural",
