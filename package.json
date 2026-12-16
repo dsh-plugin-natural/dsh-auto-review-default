@@ -2,7 +2,6 @@
   "name": "dsh-auto-review-default",
   "version": "1.0.0",
   "description": "Enable Auto review for new DeepSeek Harness sessions without changing existing sessions.",
-  "author": "dsh-plugin-natural",
   "license": "MIT",
   "homepage": "https://github.com/dsh-plugin-natural/dsh-auto-review-default#readme",
   "repository": {
